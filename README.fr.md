@@ -25,6 +25,8 @@ Le JIT va 15 à 30 fois plus vite que les deux autres, soit ~60 000 fois le temp
 
 ## Utilisation
 
+**Télécharger :** [dernière version](https://github.com/glime32/bytebeat-jit/releases/latest), déjà compilé pour Linux x86-64.
+
 ```sh
 make
 ./bytebeat "t*(42&t>>10)" --jouer                 # écouter (aplay, pw-play ou paplay)

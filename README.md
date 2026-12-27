@@ -25,6 +25,8 @@ The JIT is 15 to 30 times faster than the other two, about 60,000 times real tim
 
 ## Usage
 
+**Download:** [latest release](https://github.com/glime32/bytebeat-jit/releases/latest), built for Linux x86-64.
+
 `--jouer` = play, `-d` = duration in seconds.
 
 ```sh
